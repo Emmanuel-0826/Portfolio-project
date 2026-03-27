@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Alex Morgan | Interactive Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet"> -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">Alex<span class="dot">.</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="darkModeToggle" class="theme-btn" aria-label="Dark mode toggle">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="hero-badge">Welcome to my creative space</span>
+        <h1 class="hero-title">Crafting digital <span class="gradient-text">experiences</span> with code & design</h1>
+        <p class="hero-desc">I'm Alex Morgan — frontend developer & UI enthusiast. I build responsive, human-friendly web apps that make an impact.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="btn btn-outline">Let's Talk</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="floating-avatar">
+          <i class="fas fa-code"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Get to know me</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a passionate front-end developer with 4+ years of experience turning creative ideas into pixel-perfect, interactive websites. I love clean UI, micro-interactions, and building experiences that users genuinely enjoy.</p>
+          <p>My journey started with graphic design, which evolved into frontend development. I believe that great code should also be beautiful — and accessible to everyone.</p>
+          <div class="about-highlight">
+            <i class="fas fa-map-marker-alt"></i> Based in San Francisco, CA
+            <span><i class="fas fa-coffee"></i> Available for freelance</span>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <h3>20+</h3>
+            <p>Projects Completed</p>
+          </div>
+          <div class="stat-card">
+            <h3>12+</h3>
+            <p>Happy Clients</p>
+          </div>
+          <div class="stat-card">
+            <h3>3+</h3>
+            <p>Years Experience</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section with animated progress bars -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">My technical level</span>
+        <h2 class="section-title">Skills & Expertise</h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-info"><span>HTML5 & CSS3</span><span class="skill-percent">90%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-info"><span>JavaScript (ES6+)</span><span class="skill-percent">85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-info"><span>React.js</span><span class="skill-percent">80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-info"><span>Tailwind / Flexbox/Grid</span><span class="skill-percent">92%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-info"><span>UI/UX Principles</span><span class="skill-percent">88%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-info"><span>Git & GitHub</span><span class="skill-percent">85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section with cards and hover effects -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Recent work</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Apps</button>
+        <button class="filter-btn" data-filter="ui">UI/UX</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Project cards injected via JS but also static fallback, dynamic filter works -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section with Form Validation -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Get in touch</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>Have a project in mind?</h3>
+          <p>I'm currently available for freelance work, collaborations, or just a friendly chat. Feel free to reach out!</p>
+          <div class="contact-detail"><i class="fas fa-envelope"></i> hello@alexmorgan.dev</div>
+          <div class="contact-detail"><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</div>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <small class="error-msg" id="nameError"></small>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Email Address" required>
+            <small class="error-msg" id="emailError"></small>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+            <small class="error-msg" id="msgError"></small>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+          <div id="formFeedback" class="form-feedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>© 2026 Alex Morgan. Crafted with <i class="fas fa-heart"></i> & modern frontend magic.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
